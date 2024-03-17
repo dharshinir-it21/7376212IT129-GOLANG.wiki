@@ -54,5 +54,19 @@ Created github repo 7376212IT129-GOLANG
        -->go mod init hellogohttp/m/v2
 
 ![image](https://github.com/dharshinir-it21/7376212IT129-GOLANG/assets/95201234/7c9a1fa3-51c0-4a0e-934a-5af31c54a45f)
- 
+      --> Sample
+           --> /hello
+![image](https://github.com/dharshinir-it21/7376212IT129-GOLANG/assets/95201234/cae45081-eccb-4b12-a122-0d424f50d417)
+![image](https://github.com/dharshinir-it21/7376212IT129-GOLANG/assets/95201234/ba75f54c-9860-44fa-b70f-116e0a266c7c)
+
+     --> Exercise
+           --> /name
+![image](https://github.com/dharshinir-it21/7376212IT129-GOLANG/assets/95201234/fbb048fd-3f12-4f94-b141-682c606a21ba)
+          --> /regnumber
+![image](https://github.com/dharshinir-it21/7376212IT129-GOLANG/assets/95201234/a9e12890-0242-42be-8721-7e942a610e9d)
+         --> /department
+![image](https://github.com/dharshinir-it21/7376212IT129-GOLANG/assets/95201234/1c458699-d437-4756-b26a-89e510e89f30)
+        --> /color
+![image](https://github.com/dharshinir-it21/7376212IT129-GOLANG/assets/95201234/b56f9842-fd7b-4a26-ab99-f2a29c5e172f)
+
 

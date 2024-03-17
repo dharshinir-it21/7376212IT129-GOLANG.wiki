@@ -1,6 +1,7 @@
 Welcome to the 7376212IT129-GOLANG wiki!
 
 17/03/2024 --> works done
+
 Created github repo 7376212IT129-GOLANG
 
 1. Installed VS Code
@@ -49,5 +50,9 @@ Created github repo 7376212IT129-GOLANG
 ![image](https://github.com/dharshinir-it21/7376212IT129-GOLANG/assets/95201234/2a207993-c39b-48d6-bc22-8b49830b453c)
 
 6. http-server directory creation
+       --> cd http-server
+       -->go mod init hellogohttp/m/v2
 
+![image](https://github.com/dharshinir-it21/7376212IT129-GOLANG/assets/95201234/7c9a1fa3-51c0-4a0e-934a-5af31c54a45f)
+ 
 

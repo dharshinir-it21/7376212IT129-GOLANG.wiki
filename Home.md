@@ -88,4 +88,9 @@ Created github repo 7376212IT129-GOLANG
 --> docker hub
 ![image](https://github.com/dharshinir-it21/7376212IT129-GOLANG/assets/95201234/ae300a4d-3176-4210-8719-347af51bbadb)
 
+8. GITHUB
+--> vs code to github push 
+![image](https://github.com/dharshinir-it21/7376212IT129-GOLANG/assets/95201234/1671eca9-2e7e-4f46-ad3b-4fe4abab5531)
+
+--> github 
 

@@ -45,3 +45,6 @@ Created github repo 7376212IT129-GOLANG
 5. Hello world program
 
 ![image](https://github.com/dharshinir-it21/7376212IT129-GOLANG/assets/95201234/b18c5e2c-5902-4012-a95d-8d6e5792b61d)
+
+![image](https://github.com/dharshinir-it21/7376212IT129-GOLANG/assets/95201234/2a207993-c39b-48d6-bc22-8b49830b453c)
+

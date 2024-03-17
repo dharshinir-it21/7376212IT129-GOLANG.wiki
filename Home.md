@@ -10,8 +10,10 @@ Created github repo 7376212IT129-GOLANG
 
 2. Installed Golang
       --> Golang -- windows version download
+
 ![image](https://github.com/dharshinir-it21/7376212IT129-GOLANG/assets/95201234/71a31243-250a-431a-a4e2-f1444b547448)
 ![image](https://github.com/dharshinir-it21/7376212IT129-GOLANG/assets/95201234/fb6eca17-de1c-411c-a73c-c55d49493837)
+      --> Windows golang version check
 ![image](https://github.com/dharshinir-it21/7376212IT129-GOLANG/assets/95201234/736b3bd4-f015-4cb4-9070-bf3667bb39f9)
 
      --> Golang extension download

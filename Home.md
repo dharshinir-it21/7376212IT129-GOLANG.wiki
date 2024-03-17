@@ -60,8 +60,8 @@ Created github repo 7376212IT129-GOLANG
 ![image](https://github.com/dharshinir-it21/7376212IT129-GOLANG/assets/95201234/ba75f54c-9860-44fa-b70f-116e0a266c7c)
 
      --> Exercise
+![image](https://github.com/dharshinir-it21/7376212IT129-GOLANG/assets/95201234/eb534c6c-6270-48fd-ae7e-f2e5793572c9)
 
-![image](https://github.com/dharshinir-it21/7376212IT129-GOLANG/assets/95201234/3d197e65-630a-4672-aa36-3885031fa529)
            --> /name
 ![image](https://github.com/dharshinir-it21/7376212IT129-GOLANG/assets/95201234/fbb048fd-3f12-4f94-b141-682c606a21ba)
           --> /regnumber

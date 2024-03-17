@@ -75,4 +75,7 @@ Created github repo 7376212IT129-GOLANG
 
 ![image](https://github.com/dharshinir-it21/7376212IT129-GOLANG/assets/95201234/b56f9842-fd7b-4a26-ab99-f2a29c5e172f)
 
+7. DOCKER creation
+![image](https://github.com/dharshinir-it21/7376212IT129-GOLANG/assets/95201234/60aaa645-1f64-4072-af52-5c6bd16f3708)
+
 

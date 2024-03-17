@@ -81,5 +81,7 @@ Created github repo 7376212IT129-GOLANG
 
 ![image](https://github.com/dharshinir-it21/7376212IT129-GOLANG/assets/95201234/a65079f3-ddf6-4aec-9b44-a6c76f8620d0)
 ![image](https://github.com/dharshinir-it21/7376212IT129-GOLANG/assets/95201234/d8bab44a-522f-4f39-a368-f84f8874995b)
+![image](https://github.com/dharshinir-it21/7376212IT129-GOLANG/assets/95201234/968b11f6-dfd7-44b0-b11e-1bfd82c6f61d)
+![image](https://github.com/dharshinir-it21/7376212IT129-GOLANG/assets/95201234/ae300a4d-3176-4210-8719-347af51bbadb)
 
 

@@ -67,8 +67,12 @@ Created github repo 7376212IT129-GOLANG
           --> /regnumber
 ![image](https://github.com/dharshinir-it21/7376212IT129-GOLANG/assets/95201234/a9e12890-0242-42be-8721-7e942a610e9d)
          --> /department
+![image](https://github.com/dharshinir-it21/7376212IT129-GOLANG/assets/95201234/3b396363-24bd-4695-a5d8-e4ce8cf621dc)
+
 ![image](https://github.com/dharshinir-it21/7376212IT129-GOLANG/assets/95201234/1c458699-d437-4756-b26a-89e510e89f30)
         --> /color
+![image](https://github.com/dharshinir-it21/7376212IT129-GOLANG/assets/95201234/2e8c0f89-3c4c-40f0-a5dc-8fcda2b1fa59)
+
 ![image](https://github.com/dharshinir-it21/7376212IT129-GOLANG/assets/95201234/b56f9842-fd7b-4a26-ab99-f2a29c5e172f)
 
 
